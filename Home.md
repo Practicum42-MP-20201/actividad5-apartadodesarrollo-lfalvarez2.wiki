@@ -1,4 +1,1 @@
 # Recopilación de datos
-Los datos representan una parte fundamental del proyecto, ya que éstos nos proporcionan los elementos y la información necesaria requerida para el entrenamiento del modelo, es decir que mientras mayor cantidad de datos se tenga, mayor eficacia tendrá el modelo y sus resultados al momento de recibir nuevos datos como entrada. 
-
-Se cuenta con una cantidad de datos bastante extensa que ha sido recopilada durante el periodo de un año, la cual se ha generado a cada minuto, esta información se ha recuperado de diferentes estaciones meteorológicas, las cuales se encuentran ubicadas a nivel nacional
